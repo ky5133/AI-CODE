@@ -7,3 +7,17 @@ class 1/class 8/class 35/config.py
 class 1/class 8/class 36/config.py
 class 1/class 8/class 36/__pycache__/config.cpython-310.pyc
 class 1/class 8/class 37/config.py
+class 1/class 8/class 38/.gitignore
+class 1/class 8/class 38/__pycache__/config.cpython-310.pyc
+class 1/class 8/class 38/config.py
+# Ignore configuration files containing API keys
+**/config.py
+
+# Ignore Python cache
+**/__pycache__/
+*.pyc
+
+# Ignore environment variables
+.env
+.env.*
+!.env.example
